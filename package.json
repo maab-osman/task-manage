@@ -19,5 +19,8 @@
     "lint:frontend": "npm run lint --workspace frontend"
   },
   "author": "",
-  "license": "MIT"
+  "license": "MIT",
+  "overrides": {
+    "cross-spawn": "8.0.0"
+  }
 }
