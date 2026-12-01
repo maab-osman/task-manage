@@ -20,7 +20,5 @@
   },
   "author": "",
   "license": "MIT",
-  "overrides": {
-    "cross-spawn": "8.0.0"
-  }
+  "overrides": {}
 }
